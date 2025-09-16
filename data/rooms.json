@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Meeting Room A", "capacity": 6, "location": "Lantai 1", "image": "/images/room1.jpeg", "description": "Ruangan kecil cocok untuk 4-6 orang" },
+  { "id": 2, "name": "Meeting Room B", "capacity": 10, "location": "Lantai 2", "image": "/images/room2.jpeg", "description": "Ruang medium cocok untuk presentasi kecil" },
+  { "id": 3, "name": "Meeting Room C", "capacity": 12, "location": "Lantai 3", "image": "/images/room3.jpeg", "description": "Ruang besar dengan layar proyektor" }
+]
